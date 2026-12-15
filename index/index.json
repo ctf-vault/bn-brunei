@@ -1,4 +1,19 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Cyber Battle: Capture The Flag 2026 (11th)",
+          "path": "competitions/cyber-battle-ctf/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "cyber-battle-ctf",
+      "name": "Cyber Battle: Capture The Flag",
+      "path": "competitions/cyber-battle-ctf"
+    }
+  ],
   "schema_version": "1.0"
 }

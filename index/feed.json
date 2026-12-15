@@ -1,6 +1,28 @@
 {
   "country": "BN",
-  "events": [],
+  "events": [
+    {
+      "id": "cyber-battle-ctf",
+      "name": "Cyber Battle: Capture The Flag",
+      "organizer": "IT Protective Security Services Sdn Bhd (ITPSS)",
+      "url": "https://www.itpss.com/",
+      "years": {
+        "2026": {
+          "archived": false,
+          "name": "Cyber Battle: Capture The Flag 2026 (11th)",
+          "refs": [
+            {
+              "title": "ITPSS - 11th Cyber Battle: Capture The Flag 2026",
+              "type": "organizer_announcement",
+              "url": "https://www.itpss.com/itpss-sdn-bhd-hosts-11th-cyber-battle-capture-flag-2026"
+            }
+          ],
+          "slug": "competitions/cyber-battle-ctf/2026",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "bn",
   "name": "Brunei"
 }

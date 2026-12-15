@@ -1,0 +1,35 @@
+schema_version: "1.0"
+
+id: cyber-battle-ctf
+name: "Cyber Battle: Capture The Flag"
+country: "BN"
+
+organizer:
+  name: "IT Protective Security Services Sdn Bhd (ITPSS)"
+  website: "https://www.itpss.com/"
+
+website: "https://www.itpss.com/"
+
+description: "Annual Capture The Flag cybersecurity competition organized by ITPSS in Brunei Darussalam, with participation from Brunei and ASEAN teams."
+
+metadata:
+  established_year: null
+  recurring: true
+  formats:
+    - jeopardy
+
+status: active
+
+verification: corroborated
+
+references:
+  - title: "ITPSS - 11th Cyber Battle: Capture The Flag 2026"
+    url: "https://www.itpss.com/itpss-sdn-bhd-hosts-11th-cyber-battle-capture-flag-2026"
+    type: organizer_announcement
+    accessed: "2026-12-15"
+  - title: "ITPSS website"
+    url: "https://www.itpss.com/"
+    type: official_website
+    accessed: "2026-12-15"
+
+notes: "ITPSS describes Cyber Battle: Capture The Flag as an annual competition. The 2026 edition is described as the 11th; earlier edition years and the first edition year were not confirmed from primary sources during this research pass."

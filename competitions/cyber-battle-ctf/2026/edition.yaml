@@ -1,0 +1,29 @@
+schema_version: "1.0"
+
+id: cyber-battle-ctf-2026
+competition_id: cyber-battle-ctf
+
+year: 2026
+name: "Cyber Battle: Capture The Flag 2026 (11th)"
+
+status: completed
+
+verification: corroborated
+
+dates:
+  start: null
+  end: null
+
+statistics:
+  participant_count: null
+  challenge_count: null
+
+references:
+  - title: "ITPSS - 11th Cyber Battle: Capture The Flag 2026"
+    url: "https://www.itpss.com/itpss-sdn-bhd-hosts-11th-cyber-battle-capture-flag-2026"
+    type: organizer_announcement
+    accessed: "2026-12-15"
+
+challenge_materials_imported: false
+
+notes: "Organized by IT Protective Security Services Sdn Bhd (ITPSS) and held at Rizqun International Hotel in Brunei Darussalam, with participants from Brunei and ASEAN countries. The event page reports team 'admin:admin' (Brunei) as champion; exact competition dates were not explicitly stated on the source page."
